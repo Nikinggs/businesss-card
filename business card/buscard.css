@@ -1,0 +1,33 @@
+body {
+margin: 20px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main {
+    justify-content: space-around;
+    padding: 20px;
+    display: flex;
+    width: 600px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ddebf8;
+    color: black;
+    border-bottom: 5px solid blue;
+    border-radius: 30px;
+    margin: 0 auto;
+
+}
+
+
+.lit {
+    width: 150px;
+}
+
+.border-blue {
+   
+   
+
+.italic {
+    font-style: italic;
+}
